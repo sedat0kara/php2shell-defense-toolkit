@@ -1,0 +1,5 @@
+# Controlled defensive simulation log (inert sample, no live target)
+1040 openat(AT_FDCWD, "/var/www/html/index.php", O_RDONLY) = 4
+1041 execve("/usr/local/bin/python3", ["python3", "-I", "/opt/check.py"], 0x7fff0000) = 0
+1042 execve("/bin/sh", ["sh", "-c", "id; whoami"], 0x7fff12340000) = 0
+1043 sendto(5, "HTTP/1.1 200 OK\r\nContent-Length: 42\r\n\r\n", 41, MSG_NOSIGNAL, NULL, 0) = 41

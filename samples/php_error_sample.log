@@ -1,0 +1,4 @@
+[02-Dec-2026 10:12:04 UTC] PHP Warning: PHP Request Startup: upload_progress_ marker detected in Unknown on line 0
+[02-Dec-2026 10:12:06 UTC] PHP Notice: Undefined variable $profile in /var/www/html/page.php on line 24
+[02-Dec-2026 10:12:09 UTC] PHP Warning: session_start(): Failed to decode session object. Session has been destroyed
+[02-Dec-2026 10:12:14 UTC] PHP Fatal error: Allowed memory size of 134217728 bytes exhausted (tried to allocate 4096 bytes)
