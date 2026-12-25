@@ -2,7 +2,7 @@
 
 Defensive audit, detection, hardening, and incident triage toolkit for **PHP2Shell** (`CVE-2026-109618` and `CVE-2026-109619`).
 
-Built by **Sedat Karatas** for authorized defensive analysis, configuration verification, and blue-team incident readiness.
+Built by **Sedat Kara** for authorized defensive analysis, configuration verification, and blue-team incident readiness.
 
 > **Responsible Use:** All scripts and configurations in this repository are strictly defensive. Run checks only on systems and isolated lab environments you own or have explicit permission to assess.
 
